@@ -1,0 +1,3 @@
+**TL;DR:** No private information is collected, or preserved, which means a privacy policy is not needed.
+
+When creating an account, the account information is saved in your current browser. When changing your name or avatar, the new information is only sent to the server to generate a new token. No information is actually saved on the server. When using any of the features on the website that uses a chatroom, the logs are never visible to anyone, except the ones in that chatroom. The logs are also never saved.
